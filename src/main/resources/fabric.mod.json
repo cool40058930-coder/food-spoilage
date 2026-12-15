@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "foodspoilage",
+  "version": "${version}",
+  "name": "Food Spoilage",
+  "description": "Adds realistic food spoilage timers and storage preservation for Minecraft 1.21.1.",
+  "authors": [
+    "cool40058930"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.foodspoilage.FoodSpoilageMod"
+    ],
+    "client": [
+      "com.foodspoilage.FoodSpoilageClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

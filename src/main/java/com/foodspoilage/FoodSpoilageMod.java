@@ -52,7 +52,7 @@ public class FoodSpoilageMod implements ModInitializer {
                 for (int dx = -4; dx <= 4; dx++) {
                     for (int dz = -4; dz <= 4; dz++) {
                         if (world.isChunkLoaded(center.x + dx, center.z + dz)) {
-                            for (BlockEntity be : world.getWorldChunk(center.x + dx, center.z + dz).getBlockEntities().values()) {
+                            for (BlockEntity be : world.getChunk(center.x + dx, center.z + dz).getBlockEntities().values()) {
                                 if (be instanceof ChestBlockEntity || be instanceof BarrelBlockEntity || be instanceof ShulkerBoxBlockEntity) {
                                     processInventory((Inventory) be, time, true);
                                 }
